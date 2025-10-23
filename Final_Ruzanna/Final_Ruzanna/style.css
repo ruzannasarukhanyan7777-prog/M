@@ -1,0 +1,56 @@
+.btn-card {
+	background-color: #a2d2ff;
+}
+.login-form{
+	width: 60%;
+	border-radius: 10px;
+	margin: auto;
+	padding: 50px;
+	box-shadow: 5px 2px 35px 16px rgba(247,244,137,0.72);
+
+}
+.btn-link{
+	background-color: #ffd500;
+color: #fff;
+text-decoration: none;
+
+}
+.link-div{
+	width: max-content;
+	margin: auto;
+}
+.bg-body-navbar{
+	background-color: #0059ff;
+}
+.btn-linkk{
+	width: max-content;
+	margin: auto;
+}
+.about {
+  padding: 80px;
+  text-align: center;
+  background-color: #ff9900;
+  color: white;
+}
+.text {
+	padding: 80px;
+  background-color: #ffcb69;
+  color: white;
+}
+
+.btn-2{
+	background-color: #a2d2ff;
+}
+.bg-or{
+	background-color: #f4e8c1;
+}
+.mn{
+	 text-align: center;
+
+}
+.btn-p {
+	background-color: #f4e8c1;
+}
+.btn-k{
+	background-color: #f4e8c1;
+}
